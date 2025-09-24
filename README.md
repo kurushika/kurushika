@@ -8,7 +8,8 @@ I enjoy working with:
 - 🗄️ **SQL** for querying, testing, and analysis  
 - 📊 **Power BI** for dashboards & storytelling  
 - 🐍 **Python** for wrangling, EDA, Feature Engineering and automation  
-- 📑 **Excel** for reporting and advanced analytics  
+- 📑 **Excel** for reporting and advanced analytics
+- 📑 **Machine Learning** for training and deploying the predictive models 
 
 ---
 
@@ -49,7 +50,7 @@ I enjoy working with:
 
 ### 📘 Others  
 - Statistics (Descriptive & Inferential)  
-- Data Wrangling & EDA  
+- Data Wrangling, Feature Engineering & EDA 
 
 ---
 
